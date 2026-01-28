@@ -1,0 +1,7 @@
+{
+  "name": "Parimal Patel - MERN Developer Portfolio",
+  "description": "A high-end professional portfolio for Parimal Patel, a MERN stack developer, featuring projects like TradeBite and Rakt, and a Gemini-powered AI chat assistant.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
